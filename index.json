@@ -8,18 +8,18 @@
       "file": "lyrics/ashe/stop-the-wedding-200s.lrc"
     },
     {
-      "title": "Lady Gaga, Bruno Mars - Die With A Smile (Lyrics)",
-      "artist": "LandsXScapes",
-      "album": "Lo-Fi",
-      "durationSec": 249,
-      "file": "lyrics/landsxscapes/lady-gaga-bruno-mars-die-with-a-smile-lyrics-249s.lrc"
-    },
-    {
       "title": "The Lazy Song",
       "artist": "Bruno Mars",
       "album": "Doo-Wops & Hooligans (Deluxe)",
       "durationSec": 200,
       "file": "lyrics/bruno-mars/the-lazy-song-200s.lrc"
+    },
+    {
+      "title": "Lady Gaga, Bruno Mars - Die With A Smile (Lyrics)",
+      "artist": "LandsXScapes",
+      "album": "Lo-Fi",
+      "durationSec": 249,
+      "file": "lyrics/landsxscapes/lady-gaga-bruno-mars-die-with-a-smile-lyrics-249s.lrc"
     }
   ]
 }
