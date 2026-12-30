@@ -20,6 +20,13 @@
       "album": "Lo-Fi",
       "durationSec": 249,
       "file": "lyrics/landsxscapes/lady-gaga-bruno-mars-die-with-a-smile-lyrics-249s.lrc"
+    },
+    {
+      "title": "Despacito",
+      "artist": "Luis Fonsi & Daddy Yankee",
+      "album": "VIDA",
+      "durationSec": null,
+      "file": "lyrics/luis-fonsi-daddy-yankee/despacito.lrc"
     }
   ]
 }
