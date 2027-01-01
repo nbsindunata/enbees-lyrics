@@ -48,6 +48,13 @@
       "album": "Plastic Hearts (Apple Music Backyard Sessions Edition)",
       "durationSec": 197,
       "file": "lyrics/miley-cyrus/angels-like-you-197s.lrc"
+    },
+    {
+      "title": "A Bar Song (Tipsy)",
+      "artist": "Shaboozey",
+      "album": "Where I've Been, Isn't Where I'm Going",
+      "durationSec": null,
+      "file": "lyrics/shaboozey/a-bar-song-tipsy.lrc"
     }
   ]
 }
