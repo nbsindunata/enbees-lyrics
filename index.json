@@ -62,6 +62,13 @@
       "album": "Where I've Been, Isn't Where I'm Going",
       "durationSec": null,
       "file": "lyrics/shaboozey/a-bar-song-tipsy.lrc"
+    },
+    {
+      "title": "Mr. Brightside",
+      "artist": "The Killers",
+      "album": "Direct Hits",
+      "durationSec": null,
+      "file": "lyrics/the-killers/mr-brightside.lrc"
     }
   ]
 }
